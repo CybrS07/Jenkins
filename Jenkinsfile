@@ -1,8 +1,8 @@
 pipeline {
-    agent any
+    agent { label 'docker' }
 
     environment {
-        GITHUB_REPO = 'your-user/my-site'   // change to your repo
+        GITHUB_REPO = 'CybrS07/Jenkins'   // change to your repo
     }
 
     stages {
